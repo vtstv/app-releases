@@ -5,7 +5,7 @@
                    "website":  "https://apps.murr.li",
                    "github":  "https://github.com/vtstv"
                },
-    "updatedAt":  "2026-12-09T09:31:31Z",
+    "updatedAt":  "2026-12-09T19:34:25Z",
     "apps":  [
                  {
                      "id":  "qrcode",
@@ -29,6 +29,30 @@
                                     "sizeBytes":  24272566,
                                     "sha256":  "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78",
                                     "changelog":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation"
+                                }
+                 },
+                 {
+                     "id":  "exvira",
+                     "name":  "Exvira",
+                     "tagline":  "Fast, minimalistic multi-currency converter with real-time exchange rates and offline support.",
+                     "category":  "utilities",
+                     "platforms":  [
+                                       "android"
+                                   ],
+                     "packageName":  "com.murr.exvira",
+                     "minOs":  "Android 7.0+ (API 24)",
+                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/icon.png",
+                     "sourceRepo":  "https://github.com/vtstv/exvira",
+                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/latest.json",
+                     "latest":  {
+                                    "tagName":  "exvira-v1.2.0",
+                                    "versionName":  "1.2.0",
+                                    "versionCode":  3,
+                                    "publishedAt":  "2026-12-09T19:34:25Z",
+                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/Exvira-v1.2.0-b3-release.apk",
+                                    "sizeBytes":  11018582,
+                                    "sha256":  "e51199dd4b7b232e6bfcd5826188a8597f79f067d515e075778f26ce6e8b44df",
+                                    "changelog":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh"
                                 }
                  }
              ]

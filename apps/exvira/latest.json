@@ -1,0 +1,28 @@
+{
+    "schemaVersion":  1,
+    "appId":  "exvira",
+    "name":  "Exvira",
+    "packageName":  "com.murr.exvira",
+    "channel":  "stable",
+    "tagName":  "exvira-v1.2.0",
+    "versionName":  "1.2.0",
+    "versionCode":  3,
+    "minSdk":  24,
+    "publishedAt":  "2026-12-09T19:34:25Z",
+    "changelog":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh",
+    "changelogs":  {
+                       "en":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh",
+                       "ru":  "- Добавлено встроенное обновление приложения с проверкой SHA-256 и списком изменений\n- Обновление курсов перенесено на быстрый облачный кэш без задержек\n- Добавлен пресет M (x1 000 000) и удобное форматирование чисел с разделителями\n- Исправлено отображение стрелок изменения курса при запуске и ручном обновлении",
+                       "de":  "- Integrierte App-Updates mit SHA-256-Prüfung und kompakten Versionshinweisen\n- Wechselkurse über schnellen Cloud-Cache für zuverlässigere Aktualisierungen\n- M-Taste (x1.000.000) und übersichtliche Tausendertrennzeichen ergänzt\n- Trendpfeile für Kursänderungen beim Start und nach manueller Aktualisierung korrigiert"
+                   },
+    "assets":  {
+                   "apk":  {
+                               "name":  "Exvira-v1.2.0-b3-release.apk",
+                               "url":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/Exvira-v1.2.0-b3-release.apk",
+                               "sizeBytes":  11018582,
+                               "sha256":  "e51199dd4b7b232e6bfcd5826188a8597f79f067d515e075778f26ce6e8b44df"
+                           }
+               },
+    "sha256SumsUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/SHA256SUMS.txt",
+    "releaseUrl":  "https://github.com/vtstv/app-releases/releases/tag/exvira-v1.2.0"
+}
