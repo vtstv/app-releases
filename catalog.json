@@ -5,7 +5,7 @@
                    "website":  "https://apps.murr.li",
                    "github":  "https://github.com/vtstv"
                },
-    "updatedAt":  "2026-12-09T19:56:52Z",
+    "updatedAt":  "2026-12-09T19:59:59Z",
     "apps":  [
                  {
                      "id":  "qrcode",
@@ -32,30 +32,6 @@
                                 }
                  },
                  {
-                     "id":  "exvira",
-                     "name":  "Exvira",
-                     "tagline":  "Fast, minimalistic multi-currency converter with real-time exchange rates and offline support.",
-                     "category":  "utilities",
-                     "platforms":  [
-                                       "android"
-                                   ],
-                     "packageName":  "com.murr.exvira",
-                     "minOs":  "Android 7.0+ (API 24)",
-                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/icon.png",
-                     "sourceRepo":  "https://github.com/vtstv/exvira",
-                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/latest.json",
-                     "latest":  {
-                                    "tagName":  "exvira-v1.2.0",
-                                    "versionName":  "1.2.0",
-                                    "versionCode":  3,
-                                    "publishedAt":  "2026-12-09T19:34:25Z",
-                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/Exvira-v1.2.0-b3-release.apk",
-                                    "sizeBytes":  11018582,
-                                    "sha256":  "e51199dd4b7b232e6bfcd5826188a8597f79f067d515e075778f26ce6e8b44df",
-                                    "changelog":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh"
-                                }
-                 },
-                 {
                      "id":  "fuelprice",
                      "name":  "Fuel Price Monitor",
                      "tagline":  "Find nearby stations across Germany and compare Diesel, E5, and E10 prices on a map.",
@@ -77,6 +53,30 @@
                                     "sizeBytes":  56922806,
                                     "sha256":  "867c971a95f55d84822b0450b3e020d040b317ed7ed892a1b562694d9fd577f8",
                                     "changelog":  "- Explore live fuel prices anywhere on the map by city, ZIP code, or panning the viewport\n- Smart caching and rate-limit protection for reliable prices across Germany and Europe\n- Built-in Murr Releases self-updates with SHA-256 verification and concise release notes\n- Multi-currency display and refined station cards with quick route navigation"
+                                }
+                 },
+                 {
+                     "id":  "exvira",
+                     "name":  "Exvira",
+                     "tagline":  "Fast, minimalistic multi-currency converter with real-time exchange rates and offline support.",
+                     "category":  "utilities",
+                     "platforms":  [
+                                       "android"
+                                   ],
+                     "packageName":  "com.murr.exvira",
+                     "minOs":  "Android 7.0+ (API 24)",
+                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/icon.png",
+                     "sourceRepo":  "https://github.com/vtstv/exvira",
+                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/latest.json",
+                     "latest":  {
+                                    "tagName":  "exvira-v1.2.1",
+                                    "versionName":  "1.2.1",
+                                    "versionCode":  4,
+                                    "publishedAt":  "2026-12-09T19:59:59Z",
+                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.1/Exvira-v1.2.1-b4-release.apk",
+                                    "sizeBytes":  11018582,
+                                    "sha256":  "8691e6e0544fb8d756ffdc69c76bece9afdfdf49a5d1efc632d6cc7ce24508ce",
+                                    "changelog":  "- Added direct link to apps.murr.li alongside GitHub in About\n- Improved About screen scrolling and link touch targets\n- Includes built-in app updates with SHA-256 verification and cloud-cached rates"
                                 }
                  }
              ]

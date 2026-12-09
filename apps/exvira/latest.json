@@ -4,25 +4,25 @@
     "name":  "Exvira",
     "packageName":  "com.murr.exvira",
     "channel":  "stable",
-    "tagName":  "exvira-v1.2.0",
-    "versionName":  "1.2.0",
-    "versionCode":  3,
+    "tagName":  "exvira-v1.2.1",
+    "versionName":  "1.2.1",
+    "versionCode":  4,
     "minSdk":  24,
-    "publishedAt":  "2026-12-09T19:34:25Z",
-    "changelog":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh",
+    "publishedAt":  "2026-12-09T19:59:59Z",
+    "changelog":  "- Added direct link to apps.murr.li alongside GitHub in About\n- Improved About screen scrolling and link touch targets\n- Includes built-in app updates with SHA-256 verification and cloud-cached rates",
     "changelogs":  {
-                       "en":  "- Added built-in app updates with SHA-256 verification and localized release notes\n- Moved exchange rate syncing to a reliable cloud cache for faster updates\n- Added quick M preset (x1,000,000) and readable comma-grouped number formatting\n- Fixed currency trend arrows to display accurately on launch and manual refresh",
-                       "ru":  "- Добавлено встроенное обновление приложения с проверкой SHA-256 и списком изменений\n- Обновление курсов перенесено на быстрый облачный кэш без задержек\n- Добавлен пресет M (x1 000 000) и удобное форматирование чисел с разделителями\n- Исправлено отображение стрелок изменения курса при запуске и ручном обновлении",
-                       "de":  "- Integrierte App-Updates mit SHA-256-Prüfung und kompakten Versionshinweisen\n- Wechselkurse über schnellen Cloud-Cache für zuverlässigere Aktualisierungen\n- M-Taste (x1.000.000) und übersichtliche Tausendertrennzeichen ergänzt\n- Trendpfeile für Kursänderungen beim Start und nach manueller Aktualisierung korrigiert"
+                       "en":  "- Added direct link to apps.murr.li alongside GitHub in About\n- Improved About screen scrolling and link touch targets\n- Includes built-in app updates with SHA-256 verification and cloud-cached rates",
+                       "ru":  "- В экран «О приложении» добавлена ссылка на apps.murr.li рядом с GitHub\n- Улучшена прокрутка и область нажатия ссылок на экране «О приложении»\n- Включены встроенные обновления с проверкой SHA-256 и облачным кэшем курсов",
+                       "de":  "- Link zu apps.murr.li neben GitHub im Bereich Über hinzugefügt\n- Scrollverhalten und Tippflächen auf kleineren Bildschirmen im Über-Bereich verbessert\n- Enthält integrierte App-Updates mit SHA-256-Prüfung und Cloud-Cache für Wechselkurse"
                    },
     "assets":  {
                    "apk":  {
-                               "name":  "Exvira-v1.2.0-b3-release.apk",
-                               "url":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/Exvira-v1.2.0-b3-release.apk",
+                               "name":  "Exvira-v1.2.1-b4-release.apk",
+                               "url":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.1/Exvira-v1.2.1-b4-release.apk",
                                "sizeBytes":  11018582,
-                               "sha256":  "e51199dd4b7b232e6bfcd5826188a8597f79f067d515e075778f26ce6e8b44df"
+                               "sha256":  "8691e6e0544fb8d756ffdc69c76bece9afdfdf49a5d1efc632d6cc7ce24508ce"
                            }
                },
-    "sha256SumsUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.0/SHA256SUMS.txt",
-    "releaseUrl":  "https://github.com/vtstv/app-releases/releases/tag/exvira-v1.2.0"
+    "sha256SumsUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.1/SHA256SUMS.txt",
+    "releaseUrl":  "https://github.com/vtstv/app-releases/releases/tag/exvira-v1.2.1"
 }
