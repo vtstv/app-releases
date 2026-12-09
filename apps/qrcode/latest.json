@@ -8,7 +8,7 @@
     "versionName":  "1.5.3",
     "versionCode":  10,
     "minSdk":  24,
-    "publishedAt":  "2026-12-09T09:31:02Z",
+    "publishedAt":  "2026-12-09T09:31:31Z",
     "changelog":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation",
     "changelogs":  {
                        "en":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation",

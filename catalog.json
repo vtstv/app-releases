@@ -5,7 +5,7 @@
                    "website":  "https://apps.murr.li",
                    "github":  "https://github.com/vtstv"
                },
-    "updatedAt":  "2026-12-09T09:31:02Z",
+    "updatedAt":  "2026-12-09T09:31:31Z",
     "apps":  [
                  {
                      "id":  "qrcode",
@@ -24,7 +24,7 @@
                                     "tagName":  "qrcode-v1.5.3",
                                     "versionName":  "1.5.3",
                                     "versionCode":  10,
-                                    "publishedAt":  "2026-12-09T09:31:02Z",
+                                    "publishedAt":  "2026-12-09T09:31:31Z",
                                     "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/MurrQR-v1.5.3-b10-release.apk",
                                     "sizeBytes":  24272566,
                                     "sha256":  "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78",
