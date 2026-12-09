@@ -1,0 +1,35 @@
+{
+    "schemaVersion":  1,
+    "studio":  {
+                   "name":  "Murr Studio",
+                   "website":  "https://apps.murr.li",
+                   "github":  "https://github.com/vtstv"
+               },
+    "updatedAt":  "2026-12-09T09:31:02Z",
+    "apps":  [
+                 {
+                     "id":  "qrcode",
+                     "name":  "MurrQR",
+                     "tagline":  "Offline-first 1D/2D QR \u0026 barcode scanner, specialized parser (ICD-10, DSFinV-K, SEPA, GS1) \u0026 generator.",
+                     "category":  "utilities",
+                     "platforms":  [
+                                       "android"
+                                   ],
+                     "packageName":  "com.murr.qrcode",
+                     "minOs":  "Android 7.0+ (API 24)",
+                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/icon.png",
+                     "sourceRepo":  "https://github.com/vtstv/qrcode",
+                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/latest.json",
+                     "latest":  {
+                                    "tagName":  "qrcode-v1.5.3",
+                                    "versionName":  "1.5.3",
+                                    "versionCode":  10,
+                                    "publishedAt":  "2026-12-09T09:31:02Z",
+                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/MurrQR-v1.5.3-b10-release.apk",
+                                    "sizeBytes":  24272566,
+                                    "sha256":  "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78",
+                                    "changelog":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation"
+                                }
+                 }
+             ]
+}

@@ -1,0 +1,33 @@
+{
+    "schemaVersion":  1,
+    "appId":  "qrcode",
+    "name":  "MurrQR",
+    "packageName":  "com.murr.qrcode",
+    "channel":  "stable",
+    "tagName":  "qrcode-v1.5.3",
+    "versionName":  "1.5.3",
+    "versionCode":  10,
+    "minSdk":  24,
+    "publishedAt":  "2026-12-09T09:31:02Z",
+    "changelog":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation",
+    "changelogs":  {
+                       "en":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation",
+                       "ru":  "- Удобное автообновление через единый хаб Murr Releases с кратким списком изменений\n- Полная поддержка новейших стандартов безопасности и производительности Android 16\n- Стабильное и быстрое офлайн-сканирование, разбор чеков и генерация QR-кодов",
+                       "de":  "- Nahtlose In-App-Updates über den zentralen Murr Releases Hub mit klaren Hinweisen\n- Volle Kompatibilität mit aktuellen Android-16-Sicherheits- und Leistungsstandards\n- Zuverlässiges Offline-Scannen, Beleg-Parsing und QR-Code-Erstellung",
+                       "uk":  "- Зручне автооновлення через центральний хаб Murr Releases із коротким описом змін\n- Повна підтримка сучасних стандартів безпеки та продуктивності Android 16\n- Швидке офлайн-сканування, розбір чеків та створення QR-кодів",
+                       "pl":  "- Wygodne aktualizacje w aplikacji przez centralny hub Murr Releases z czytelnym opisem zmian\n- Pełna zgodność z najnowszymi standardami bezpieczeństwa i wydajności Androida 16\n- Szybkie skanowanie offline, odczyt paragonów i generowanie kodów QR",
+                       "tr":  "- Net sürüm notlarıyla Murr Releases merkezi üzerinden sorunsuz uygulama içi güncelleme\n- En yeni Android 16 güvenlik ve performans standartlarıyla tam uyumluluk\n- Hızlı çevrimdışı tarama, fiş çözümleme ve QR kod oluşturma",
+                       "es":  "- Actualizaciones integradas mediante Murr Releases con notas claras y breves\n- Compatibilidad total con las mejoras de seguridad y rendimiento de Android 16\n- Escaneo sin conexión, lectura de recibos y generación de QR más fluidos",
+                       "ar":  "- تحديثات سلسة داخل التطبيق عبر مركز Murr Releases مع ملخص واضح للتغييرات\n- توافق كامل مع أحدث معايير الأمان والأداء في Android 16\n- مسح ضوئي أسرع دون اتصال وقراءة الإيصالات وإنشاء رموز QR"
+                   },
+    "assets":  {
+                   "apk":  {
+                               "name":  "MurrQR-v1.5.3-b10-release.apk",
+                               "url":  "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/MurrQR-v1.5.3-b10-release.apk",
+                               "sizeBytes":  24272566,
+                               "sha256":  "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78"
+                           }
+               },
+    "sha256SumsUrl":  "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/SHA256SUMS.txt",
+    "releaseUrl":  "https://github.com/vtstv/app-releases/releases/tag/qrcode-v1.5.3"
+}
