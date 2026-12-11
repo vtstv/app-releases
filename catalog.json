@@ -1,83 +1,108 @@
 {
-    "schemaVersion":  1,
-    "studio":  {
-                   "name":  "Murr Studio",
-                   "website":  "https://apps.murr.li",
-                   "github":  "https://github.com/vtstv"
-               },
-    "updatedAt":  "2026-12-09T19:59:59Z",
-    "apps":  [
-                 {
-                     "id":  "qrcode",
-                     "name":  "MurrQR",
-                     "tagline":  "Offline-first 1D/2D QR \u0026 barcode scanner, specialized parser (ICD-10, DSFinV-K, SEPA, GS1) \u0026 generator.",
-                     "category":  "utilities",
-                     "platforms":  [
-                                       "android"
-                                   ],
-                     "packageName":  "com.murr.qrcode",
-                     "minOs":  "Android 7.0+ (API 24)",
-                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/icon.png",
-                     "sourceRepo":  "https://github.com/vtstv/qrcode",
-                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/latest.json",
-                     "latest":  {
-                                    "tagName":  "qrcode-v1.5.3",
-                                    "versionName":  "1.5.3",
-                                    "versionCode":  10,
-                                    "publishedAt":  "2026-12-09T09:31:31Z",
-                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/MurrQR-v1.5.3-b10-release.apk",
-                                    "sizeBytes":  24272566,
-                                    "sha256":  "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78",
-                                    "changelog":  "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation"
-                                }
-                 },
-                 {
-                     "id":  "fuelprice",
-                     "name":  "Fuel Price Monitor",
-                     "tagline":  "Find nearby stations across Germany and compare Diesel, E5, and E10 prices on a map.",
-                     "category":  "utilities",
-                     "platforms":  [
-                                       "android"
-                                   ],
-                     "packageName":  "com.fuelmonitor.fuel_price_monitor_android",
-                     "minOs":  "Android 7.0+ (API 24)",
-                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/fuelprice/icon.png",
-                     "sourceRepo":  "https://github.com/vtstv/FuelPrice",
-                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/fuelprice/latest.json",
-                     "latest":  {
-                                    "tagName":  "fuelprice-v1.3.0",
-                                    "versionName":  "1.3.0",
-                                    "versionCode":  3,
-                                    "publishedAt":  "2026-12-09T19:56:52Z",
-                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/fuelprice-v1.3.0/FuelPriceMonitor-v1.3.0-b3-release.apk",
-                                    "sizeBytes":  56922806,
-                                    "sha256":  "867c971a95f55d84822b0450b3e020d040b317ed7ed892a1b562694d9fd577f8",
-                                    "changelog":  "- Explore live fuel prices anywhere on the map by city, ZIP code, or panning the viewport\n- Smart caching and rate-limit protection for reliable prices across Germany and Europe\n- Built-in Murr Releases self-updates with SHA-256 verification and concise release notes\n- Multi-currency display and refined station cards with quick route navigation"
-                                }
-                 },
-                 {
-                     "id":  "exvira",
-                     "name":  "Exvira",
-                     "tagline":  "Fast, minimalistic multi-currency converter with real-time exchange rates and offline support.",
-                     "category":  "utilities",
-                     "platforms":  [
-                                       "android"
-                                   ],
-                     "packageName":  "com.murr.exvira",
-                     "minOs":  "Android 7.0+ (API 24)",
-                     "iconUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/icon.png",
-                     "sourceRepo":  "https://github.com/vtstv/exvira",
-                     "manifestUrl":  "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/latest.json",
-                     "latest":  {
-                                    "tagName":  "exvira-v1.2.1",
-                                    "versionName":  "1.2.1",
-                                    "versionCode":  4,
-                                    "publishedAt":  "2026-12-09T19:59:59Z",
-                                    "downloadUrl":  "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.1/Exvira-v1.2.1-b4-release.apk",
-                                    "sizeBytes":  11018582,
-                                    "sha256":  "8691e6e0544fb8d756ffdc69c76bece9afdfdf49a5d1efc632d6cc7ce24508ce",
-                                    "changelog":  "- Added direct link to apps.murr.li alongside GitHub in About\n- Improved About screen scrolling and link touch targets\n- Includes built-in app updates with SHA-256 verification and cloud-cached rates"
-                                }
-                 }
-             ]
+  "schemaVersion": 1,
+  "studio": {
+    "name": "Murr Studio",
+    "website": "https://apps.murr.li",
+    "github": "https://github.com/vtstv"
+  },
+  "updatedAt": "2026-12-11T23:33:51Z",
+  "apps": [
+    {
+      "id": "qrcode",
+      "name": "MurrQR",
+      "tagline": "Offline-first 1D/2D QR & barcode scanner, specialized parser (ICD-10, DSFinV-K, SEPA, GS1) & generator.",
+      "category": "utilities",
+      "platforms": [
+        "android"
+      ],
+      "packageName": "com.murr.qrcode",
+      "minOs": "Android 7.0+ (API 24)",
+      "iconUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/icon.png",
+      "sourceRepo": "https://github.com/vtstv/qrcode",
+      "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/qrcode/latest.json",
+      "latest": {
+        "tagName": "qrcode-v1.5.3",
+        "versionName": "1.5.3",
+        "versionCode": 10,
+        "publishedAt": "2026-12-09T09:31:31Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/qrcode-v1.5.3/MurrQR-v1.5.3-b10-release.apk",
+        "sizeBytes": 24272566,
+        "sha256": "846714eb64797500402b158664baee484d007cbc26015660ee0e78607e71ff78",
+        "changelog": "- Seamless in-app updates via the Murr Releases hub with clear release notes\n- Full compatibility with the latest Android 16 security and performance updates\n- Faster offline scanning, receipt parsing, and QR code generation"
+      }
+    },
+    {
+      "id": "fuelprice",
+      "name": "Fuel Price Monitor",
+      "tagline": "Find nearby stations across Germany and compare Diesel, E5, and E10 prices on a map.",
+      "category": "utilities",
+      "platforms": [
+        "android"
+      ],
+      "packageName": "com.fuelmonitor.fuel_price_monitor_android",
+      "minOs": "Android 7.0+ (API 24)",
+      "iconUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/fuelprice/icon.png",
+      "sourceRepo": "https://github.com/vtstv/FuelPrice",
+      "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/fuelprice/latest.json",
+      "latest": {
+        "tagName": "fuelprice-v1.3.0",
+        "versionName": "1.3.0",
+        "versionCode": 3,
+        "publishedAt": "2026-12-09T19:56:52Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/fuelprice-v1.3.0/FuelPriceMonitor-v1.3.0-b3-release.apk",
+        "sizeBytes": 56922806,
+        "sha256": "867c971a95f55d84822b0450b3e020d040b317ed7ed892a1b562694d9fd577f8",
+        "changelog": "- Explore live fuel prices anywhere on the map by city, ZIP code, or panning the viewport\n- Smart caching and rate-limit protection for reliable prices across Germany and Europe\n- Built-in Murr Releases self-updates with SHA-256 verification and concise release notes\n- Multi-currency display and refined station cards with quick route navigation"
+      }
+    },
+    {
+      "id": "exvira",
+      "name": "Exvira",
+      "tagline": "Fast, minimalistic multi-currency converter with real-time exchange rates and offline support.",
+      "category": "utilities",
+      "platforms": [
+        "android"
+      ],
+      "packageName": "com.murr.exvira",
+      "minOs": "Android 7.0+ (API 24)",
+      "iconUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/icon.png",
+      "sourceRepo": "https://github.com/vtstv/exvira",
+      "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/exvira/latest.json",
+      "latest": {
+        "tagName": "exvira-v1.2.1",
+        "versionName": "1.2.1",
+        "versionCode": 4,
+        "publishedAt": "2026-12-09T19:59:59Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/exvira-v1.2.1/Exvira-v1.2.1-b4-release.apk",
+        "sizeBytes": 11018582,
+        "sha256": "8691e6e0544fb8d756ffdc69c76bece9afdfdf49a5d1efc632d6cc7ce24508ce",
+        "changelog": "- Added direct link to apps.murr.li alongside GitHub in About\n- Improved About screen scrolling and link touch targets\n- Includes built-in app updates with SHA-256 verification and cloud-cached rates"
+      }
+    },
+    {
+      "id": "golos",
+      "name": "Golos",
+      "tagline": "Private voice, video, screen sharing, and contacts app for Android with instant browser calling.",
+      "category": "utilities",
+      "platforms": [
+        "android",
+        "web"
+      ],
+      "packageName": "li.murr.golos",
+      "minOs": "Android 8.0+ (API 26)",
+      "iconUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/icon.png",
+      "sourceRepo": "https://github.com/vtstv/golos",
+      "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
+      "latest": {
+        "tagName": "golos-v1.0.1",
+        "versionName": "1.0.1",
+        "versionCode": 2,
+        "publishedAt": "2026-12-11T23:33:51Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/Golos-v1.0.1-b2-release.apk",
+        "sizeBytes": 47711618,
+        "sha256": "145fe0eea2dfac9b5e9f8d5d55619a904ce60030987d57f79f96e4399553f048",
+        "changelog": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes"
+      }
+    }
+  ]
 }

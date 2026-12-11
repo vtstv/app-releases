@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "appId": "golos",
+  "name": "Golos",
+  "packageName": "li.murr.golos",
+  "channel": "stable",
+  "tagName": "golos-v1.0.1",
+  "versionName": "1.0.1",
+  "versionCode": 2,
+  "minSdk": 26,
+  "publishedAt": "2026-12-11T23:33:51Z",
+  "changelog": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes",
+  "changelogs": {
+    "en": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes",
+    "ru": "- Добавлены темы оформления «Эфир» и «Бумага» со светлым и тёмным режимами на Android и в вебе\n- Улучшены вход и синхронизация контактов через Google и GitHub с защитой капчей-пазлом\n- Повышена надёжность аудиомаршрутизации, Bluetooth и режима мини-окна во время звонка\n- Добавлена встроенная проверка обновлений из Release Hub с проверкой SHA-256",
+    "de": "- Neue Designs „Äther“ und „Papier“ mit hellem und dunklem Modus für Android und Web hinzugefügt\n- Anmeldung und Kontaktsynchronisierung über Google und GitHub mit Puzzle-Schutz verbessert\n- Audio-Routing, Bluetooth-Übergabe und Bild-in-Bild während Anrufen stabiler gemacht\n- Integrierte Update-Prüfung über den Release Hub mit SHA-256-Verifizierung hinzugefügt"
+  },
+  "assets": {
+    "apk": {
+      "name": "Golos-v1.0.1-b2-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/Golos-v1.0.1-b2-release.apk",
+      "sizeBytes": 47711618,
+      "sha256": "145fe0eea2dfac9b5e9f8d5d55619a904ce60030987d57f79f96e4399553f048"
+    }
+  },
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.1"
+}
