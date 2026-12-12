@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.3",
-  "versionName": "1.0.3",
-  "versionCode": 4,
+  "tagName": "golos-v1.0.4",
+  "versionName": "1.0.4",
+  "versionCode": 5,
   "minSdk": 26,
-  "publishedAt": "2026-12-12T00:29:25Z",
-  "changelog": "- Moved Contacts, Call History, Account, Camera Check, and Settings into a clean hamburger drawer\n- Simplified the home screen to focus on starting or joining a private call without scrolling\n- Moved missed call and pending request notifications onto the menu badge",
+  "publishedAt": "2026-12-12T00:40:26Z",
+  "changelog": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header",
   "changelogs": {
-    "en": "- Moved Contacts, Call History, Account, Camera Check, and Settings into a clean hamburger drawer\n- Simplified the home screen to focus on starting or joining a private call without scrolling\n- Moved missed call and pending request notifications onto the menu badge",
-    "ru": "- Контакты, история звонков, аккаунт, проверка камеры и настройки перенесены в выдвижное меню ☰\n- Главный экран стал компактнее и умещается без прокрутки: только создание звонка и вход по коду\n- Уведомления о пропущенных звонках и заявках перенесены на значок меню",
-    "de": "- Kontakte, Anrufverlauf, Konto, Kamera-Check und Einstellungen in das Hamburger-Menü verschoben\n- Startbildschirm auf Anruf starten und per Code beitreten verschlankt (ohne Scrollen)\n- Hinweise zu verpassten Anrufen und Kontaktanfragen auf dem Menü-Symbol gebündelt"
+    "en": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header",
+    "ru": "- Строка с меню ☰ и профилем перенесена в самый верх главного экрана над секцией Call room\n- Сохранена компактная компоновка создания и входа в звонок под шапкой",
+    "de": "- Menü-Symbol ☰ und Profilleiste ganz oben auf dem Startbildschirm über den Bereich Call room verschoben\n- Kompakte Ein-Bildschirm-Aufteilung für Anrufstart und Code-Beitritt beibehalten"
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.3-b4-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.3/Golos-v1.0.3-b4-release.apk",
+      "name": "Golos-v1.0.4-b5-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/Golos-v1.0.4-b5-release.apk",
       "sizeBytes": 47737886,
-      "sha256": "776d431d7cd4e3a4ad0def4301050fe682c32d2931db5d0eecec096b44a1075a"
+      "sha256": "4fb4785d258f8179c3f926cb15fafb4b6e015544298e2511373baf38882f1458"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.3/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.3"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.4"
 }

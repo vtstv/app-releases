@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-12T00:29:25Z",
+  "updatedAt": "2026-12-12T00:40:26Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.3",
-        "versionName": "1.0.3",
-        "versionCode": 4,
-        "publishedAt": "2026-12-12T00:29:25Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.3/Golos-v1.0.3-b4-release.apk",
+        "tagName": "golos-v1.0.4",
+        "versionName": "1.0.4",
+        "versionCode": 5,
+        "publishedAt": "2026-12-12T00:40:26Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/Golos-v1.0.4-b5-release.apk",
         "sizeBytes": 47737886,
-        "sha256": "776d431d7cd4e3a4ad0def4301050fe682c32d2931db5d0eecec096b44a1075a",
-        "changelog": "- Moved Contacts, Call History, Account, Camera Check, and Settings into a clean hamburger drawer\n- Simplified the home screen to focus on starting or joining a private call without scrolling\n- Moved missed call and pending request notifications onto the menu badge"
+        "sha256": "4fb4785d258f8179c3f926cb15fafb4b6e015544298e2511373baf38882f1458",
+        "changelog": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header"
       }
     }
   ]
