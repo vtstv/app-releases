@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.2",
-  "versionName": "1.0.2",
-  "versionCode": 3,
+  "tagName": "golos-v1.0.3",
+  "versionName": "1.0.3",
+  "versionCode": 4,
   "minSdk": 26,
-  "publishedAt": "2026-12-12T00:14:01Z",
-  "changelog": "- Hid account email from the main screen for stronger everyday privacy\n- Simplified settings by removing advanced server URL and backup key fields\n- Added direct Murr Studio (apps.murr.li) and GitHub links in About\n- Confirmed Glass as the default visual theme on Android and Web",
+  "publishedAt": "2026-12-12T00:29:25Z",
+  "changelog": "- Moved Contacts, Call History, Account, Camera Check, and Settings into a clean hamburger drawer\n- Simplified the home screen to focus on starting or joining a private call without scrolling\n- Moved missed call and pending request notifications onto the menu badge",
   "changelogs": {
-    "en": "- Hid account email from the main screen for stronger everyday privacy\n- Simplified settings by removing advanced server URL and backup key fields\n- Added direct Murr Studio (apps.murr.li) and GitHub links in About\n- Confirmed Glass as the default visual theme on Android and Web",
-    "ru": "- Скрыт email аккаунта с главного экрана для большей приватности\n- Упрощены настройки: убраны лишние поля адреса сервера и резервного ключа\n- Добавлены ссылки на apps.murr.li и GitHub под копирайтом\n- Стеклянная тема (Glass) закреплена как оформление по умолчанию",
-    "de": "- Konto-E-Mail für mehr Privatsphäre vom Startbildschirm ausgeblendet\n- Einstellungen ohne technische Server-URL- und Backup-Schlüssel-Felder vereinfacht\n- Direkte Links zu apps.murr.li und GitHub im Info-Bereich ergänzt\n- Glas-Design als Standarddarstellung auf Android und im Web festgelegt"
+    "en": "- Moved Contacts, Call History, Account, Camera Check, and Settings into a clean hamburger drawer\n- Simplified the home screen to focus on starting or joining a private call without scrolling\n- Moved missed call and pending request notifications onto the menu badge",
+    "ru": "- Контакты, история звонков, аккаунт, проверка камеры и настройки перенесены в выдвижное меню ☰\n- Главный экран стал компактнее и умещается без прокрутки: только создание звонка и вход по коду\n- Уведомления о пропущенных звонках и заявках перенесены на значок меню",
+    "de": "- Kontakte, Anrufverlauf, Konto, Kamera-Check und Einstellungen in das Hamburger-Menü verschoben\n- Startbildschirm auf Anruf starten und per Code beitreten verschlankt (ohne Scrollen)\n- Hinweise zu verpassten Anrufen und Kontaktanfragen auf dem Menü-Symbol gebündelt"
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.2-b3-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.2/Golos-v1.0.2-b3-release.apk",
-      "sizeBytes": 47711290,
-      "sha256": "8d03ed998078f2961c94aedfbabbf402ce26c0f2a9bf1900ce140d2ac7305b9d"
+      "name": "Golos-v1.0.3-b4-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.3/Golos-v1.0.3-b4-release.apk",
+      "sizeBytes": 47737886,
+      "sha256": "776d431d7cd4e3a4ad0def4301050fe682c32d2931db5d0eecec096b44a1075a"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.2/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.2"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.3/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.3"
 }
