@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-12T00:40:26Z",
+  "updatedAt": "2026-12-12T16:06:14Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.4",
-        "versionName": "1.0.4",
-        "versionCode": 5,
-        "publishedAt": "2026-12-12T00:40:26Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/Golos-v1.0.4-b5-release.apk",
-        "sizeBytes": 47737886,
-        "sha256": "4fb4785d258f8179c3f926cb15fafb4b6e015544298e2511373baf38882f1458",
-        "changelog": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header"
+        "tagName": "golos-v1.0.5",
+        "versionName": "1.0.5",
+        "versionCode": 6,
+        "publishedAt": "2026-12-12T16:06:14Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.5/Golos-v1.0.5-b6-release.apk",
+        "sizeBytes": 47773718,
+        "sha256": "66ade2a337f1f328f097e9441518c18a8a1312a96f046c7a89409ed3b1810e85",
+        "changelog": "- Added separate Calls, Contacts, and History tabs on Android and the web\n- Added call history clearing with confirmation\n- Improved the responsive web layout, six-digit code entry, and live call diagnostics"
       }
     }
   ]

@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.4",
-  "versionName": "1.0.4",
-  "versionCode": 5,
+  "tagName": "golos-v1.0.5",
+  "versionName": "1.0.5",
+  "versionCode": 6,
   "minSdk": 26,
-  "publishedAt": "2026-12-12T00:40:26Z",
-  "changelog": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header",
+  "publishedAt": "2026-12-12T16:06:14Z",
+  "changelog": "- Added separate Calls, Contacts, and History tabs on Android and the web\n- Added call history clearing with confirmation\n- Improved the responsive web layout, six-digit code entry, and live call diagnostics",
   "changelogs": {
-    "en": "- Moved the hamburger menu and profile bar to the very top of the home screen above the Call room banner\n- Kept one-screen call creation and join controls cleanly balanced below the header",
-    "ru": "- Строка с меню ☰ и профилем перенесена в самый верх главного экрана над секцией Call room\n- Сохранена компактная компоновка создания и входа в звонок под шапкой",
-    "de": "- Menü-Symbol ☰ und Profilleiste ganz oben auf dem Startbildschirm über den Bereich Call room verschoben\n- Kompakte Ein-Bildschirm-Aufteilung für Anrufstart und Code-Beitritt beibehalten"
+    "en": "- Added separate Calls, Contacts, and History tabs on Android and the web\n- Added call history clearing with confirmation\n- Improved the responsive web layout, six-digit code entry, and live call diagnostics",
+    "ru": "- Добавлены отдельные вкладки «Звонки», «Контакты» и «История» на Android и в вебе\n- Добавлена очистка истории звонков с подтверждением\n- Обновлены адаптивная веб-страница, ввод шестизначного кода и диагностика связи",
+    "de": "- Separate Bereiche für Anrufe, Kontakte und Verlauf auf Android und im Web ergänzt\n- Anrufverlauf kann nach Bestätigung gelöscht werden\n- Responsives Weblayout, Eingabe des sechsstelligen Codes und Verbindungsdiagnose verbessert"
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.4-b5-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/Golos-v1.0.4-b5-release.apk",
-      "sizeBytes": 47737886,
-      "sha256": "4fb4785d258f8179c3f926cb15fafb4b6e015544298e2511373baf38882f1458"
+      "name": "Golos-v1.0.5-b6-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.5/Golos-v1.0.5-b6-release.apk",
+      "sizeBytes": 47773718,
+      "sha256": "66ade2a337f1f328f097e9441518c18a8a1312a96f046c7a89409ed3b1810e85"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.4/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.4"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.5/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.5"
 }
