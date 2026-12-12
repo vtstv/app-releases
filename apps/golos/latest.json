@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.1",
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "tagName": "golos-v1.0.2",
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "minSdk": 26,
-  "publishedAt": "2026-12-11T23:33:51Z",
-  "changelog": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes",
+  "publishedAt": "2026-12-12T00:14:01Z",
+  "changelog": "- Hid account email from the main screen for stronger everyday privacy\n- Simplified settings by removing advanced server URL and backup key fields\n- Added direct Murr Studio (apps.murr.li) and GitHub links in About\n- Confirmed Glass as the default visual theme on Android and Web",
   "changelogs": {
-    "en": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes",
-    "ru": "- Добавлены темы оформления «Эфир» и «Бумага» со светлым и тёмным режимами на Android и в вебе\n- Улучшены вход и синхронизация контактов через Google и GitHub с защитой капчей-пазлом\n- Повышена надёжность аудиомаршрутизации, Bluetooth и режима мини-окна во время звонка\n- Добавлена встроенная проверка обновлений из Release Hub с проверкой SHA-256",
-    "de": "- Neue Designs „Äther“ und „Papier“ mit hellem und dunklem Modus für Android und Web hinzugefügt\n- Anmeldung und Kontaktsynchronisierung über Google und GitHub mit Puzzle-Schutz verbessert\n- Audio-Routing, Bluetooth-Übergabe und Bild-in-Bild während Anrufen stabiler gemacht\n- Integrierte Update-Prüfung über den Release Hub mit SHA-256-Verifizierung hinzugefügt"
+    "en": "- Hid account email from the main screen for stronger everyday privacy\n- Simplified settings by removing advanced server URL and backup key fields\n- Added direct Murr Studio (apps.murr.li) and GitHub links in About\n- Confirmed Glass as the default visual theme on Android and Web",
+    "ru": "- Скрыт email аккаунта с главного экрана для большей приватности\n- Упрощены настройки: убраны лишние поля адреса сервера и резервного ключа\n- Добавлены ссылки на apps.murr.li и GitHub под копирайтом\n- Стеклянная тема (Glass) закреплена как оформление по умолчанию",
+    "de": "- Konto-E-Mail für mehr Privatsphäre vom Startbildschirm ausgeblendet\n- Einstellungen ohne technische Server-URL- und Backup-Schlüssel-Felder vereinfacht\n- Direkte Links zu apps.murr.li und GitHub im Info-Bereich ergänzt\n- Glas-Design als Standarddarstellung auf Android und im Web festgelegt"
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.1-b2-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/Golos-v1.0.1-b2-release.apk",
-      "sizeBytes": 47711618,
-      "sha256": "145fe0eea2dfac9b5e9f8d5d55619a904ce60030987d57f79f96e4399553f048"
+      "name": "Golos-v1.0.2-b3-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.2/Golos-v1.0.2-b3-release.apk",
+      "sizeBytes": 47711290,
+      "sha256": "8d03ed998078f2961c94aedfbabbf402ce26c0f2a9bf1900ce140d2ac7305b9d"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.1"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.2/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.2"
 }

@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-11T23:33:51Z",
+  "updatedAt": "2026-12-12T00:14:01Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.1",
-        "versionName": "1.0.1",
-        "versionCode": 2,
-        "publishedAt": "2026-12-11T23:33:51Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.1/Golos-v1.0.1-b2-release.apk",
-        "sizeBytes": 47711618,
-        "sha256": "145fe0eea2dfac9b5e9f8d5d55619a904ce60030987d57f79f96e4399553f048",
-        "changelog": "- Added Air and Folio visual themes alongside Light and Dark modes across Android and Web\n- Improved account sign-in and contact sync via Google and GitHub with puzzle captcha protection\n- Improved audio routing reliability, Bluetooth handoff, and Picture-in-Picture during calls\n- Added in-app Release Hub update checks with SHA-256 verification and localized release notes"
+        "tagName": "golos-v1.0.2",
+        "versionName": "1.0.2",
+        "versionCode": 3,
+        "publishedAt": "2026-12-12T00:14:01Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.2/Golos-v1.0.2-b3-release.apk",
+        "sizeBytes": 47711290,
+        "sha256": "8d03ed998078f2961c94aedfbabbf402ce26c0f2a9bf1900ce140d2ac7305b9d",
+        "changelog": "- Hid account email from the main screen for stronger everyday privacy\n- Simplified settings by removing advanced server URL and backup key fields\n- Added direct Murr Studio (apps.murr.li) and GitHub links in About\n- Confirmed Glass as the default visual theme on Android and Web"
       }
     }
   ]
