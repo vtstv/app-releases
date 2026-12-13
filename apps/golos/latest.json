@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.11",
-  "versionName": "1.0.11",
-  "versionCode": 12,
+  "tagName": "golos-v1.0.12",
+  "versionName": "1.0.12",
+  "versionCode": 13,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T13:39:14Z",
-  "changelog": "- Choose Auto, Data saver, HD, or Audio only before creating a call or while in the room.\n- Switch the interface language during a call from the globe menu without leaving the room.",
+  "publishedAt": "2026-12-13T13:59:08Z",
+  "changelog": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to.",
   "changelogs": {
-    "en": "- Choose Auto, Data saver, HD, or Audio only before creating a call or while in the room.\n- Switch the interface language during a call from the globe menu without leaving the room.",
-    "ru": "- Выбирайте «Авто», «Экономия трафика», «HD» или «Только звук» перед созданием звонка или уже в комнате.\n- Меняйте язык интерфейса через меню с глобусом, не выходя из звонка.",
-    "de": "- Automatisch, Datensparmodus, HD oder Nur Audio vor oder während eines Anrufs auswählen.\n- Die Oberflächensprache im Globus-Menü wechseln, ohne den Anruf zu verlassen."
+    "en": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to.",
+    "ru": "- Открывайте «Параметры звонка» на главном экране Android. До создания комнаты можно выбрать имя, камеру, подтверждение входа и качество видео.\n- Камера и микрофон проверяются только по вашей команде.",
+    "de": "- Anrufoptionen in Android öffnen und Name, Kamera, Gastfreigabe und Videoqualität vor dem Anruf einstellen.\n- Kamera und Mikrofon werden nur auf Wunsch geprüft."
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.11-b12-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.11/Golos-v1.0.11-b12-release.apk",
-      "sizeBytes": 47840118,
-      "sha256": "b86bb9d867ef3cad92e31b1b868cf14d2953747b8b730327f5cf67f5e27df97f"
+      "name": "Golos-v1.0.12-b13-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/Golos-v1.0.12-b13-release.apk",
+      "sizeBytes": 47843870,
+      "sha256": "113bcf0fabde05f782fb757d9a12cbc65babb12c797b18be860e84ccd8e578de"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.11/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.11"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.12"
 }

@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-13T13:39:14Z",
+  "updatedAt": "2026-12-13T13:59:08Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.11",
-        "versionName": "1.0.11",
-        "versionCode": 12,
-        "publishedAt": "2026-12-13T13:39:14Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.11/Golos-v1.0.11-b12-release.apk",
-        "sizeBytes": 47840118,
-        "sha256": "b86bb9d867ef3cad92e31b1b868cf14d2953747b8b730327f5cf67f5e27df97f",
-        "changelog": "- Choose Auto, Data saver, HD, or Audio only before creating a call or while in the room.\n- Switch the interface language during a call from the globe menu without leaving the room."
+        "tagName": "golos-v1.0.12",
+        "versionName": "1.0.12",
+        "versionCode": 13,
+        "publishedAt": "2026-12-13T13:59:08Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/Golos-v1.0.12-b13-release.apk",
+        "sizeBytes": 47843870,
+        "sha256": "113bcf0fabde05f782fb757d9a12cbc65babb12c797b18be860e84ccd8e578de",
+        "changelog": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to."
       }
     }
   ]
