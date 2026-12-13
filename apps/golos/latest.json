@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.13",
-  "versionName": "1.0.13",
-  "versionCode": 14,
+  "tagName": "golos-v1.0.14",
+  "versionName": "1.0.14",
+  "versionCode": 15,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T14:13:22Z",
-  "changelog": "- Call options now appears below Start Call and Join by Invitation.\n- Check your camera and microphone on a dedicated screen with a mic level meter and front/rear camera switching.\n- Choose video quality from a compact vertical menu before or during a call.",
+  "publishedAt": "2026-12-13T14:21:13Z",
+  "changelog": "- Call options now opens fully without stopping halfway.",
   "changelogs": {
-    "en": "- Call options now appears below Start Call and Join by Invitation.\n- Check your camera and microphone on a dedicated screen with a mic level meter and front/rear camera switching.\n- Choose video quality from a compact vertical menu before or during a call.",
-    "ru": "- «Параметры звонка» теперь под кнопками создания звонка и входа по приглашению.\n- Проверяйте камеру и микрофон на отдельном экране с индикатором звука и переключением камер.\n- Выбирайте качество видео в компактном вертикальном меню до или во время звонка.",
-    "de": "- Anrufoptionen stehen jetzt unter Anruf starten und Per Einladung beitreten.\n- Kamera und Mikrofon auf einer eigenen Seite prüfen, mit Pegelanzeige und Wechsel zwischen Front- und Rückkamera.\n- Videoqualität vor oder während eines Anrufs aus einem vertikalen Menü wählen."
+    "en": "- Call options now opens fully without stopping halfway.",
+    "ru": "- Шторка «Параметры звонка» теперь сразу открывается целиком.",
+    "de": "- Die Anrufoptionen öffnen sich sofort vollständig."
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.13-b14-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.13/Golos-v1.0.13-b14-release.apk",
+      "name": "Golos-v1.0.14-b15-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.14/Golos-v1.0.14-b15-release.apk",
       "sizeBytes": 47849050,
-      "sha256": "34f469fcba2093e1a754bc5f85a50e0820c41699c8436edd0600f175f98184f0"
+      "sha256": "bde72b50f63b5ec2bd8e442b2dbc3c7370480fd9936125d8c0ddebb567378296"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.13/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.13"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.14/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.14"
 }
