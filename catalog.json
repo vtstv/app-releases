@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-13T11:55:15Z",
+  "updatedAt": "2026-12-13T12:06:45Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.7",
-        "versionName": "1.0.7",
-        "versionCode": 8,
-        "publishedAt": "2026-12-13T11:55:15Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.7/Golos-v1.0.7-b8-release.apk",
-        "sizeBytes": 47808394,
-        "sha256": "8cd79c6da0d7cad52919c631ce69b82e4a7668f326a87528e84cc26fb98bcc69",
-        "changelog": "- Confirm your email when creating an Android account.\n- Recover your password with a six-digit email code.\n- Check password requirements as you type and show or hide your password."
+        "tagName": "golos-v1.0.8",
+        "versionName": "1.0.8",
+        "versionCode": 9,
+        "publishedAt": "2026-12-13T12:06:45Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.8/Golos-v1.0.8-b9-release.apk",
+        "sizeBytes": 47810990,
+        "sha256": "62558e9c429cceffdfe83840203e3ac560b868182da58cb5530ff473d255c363",
+        "changelog": "- Sign out on Android and return to guest mode or sign in with another account.\n- See the sign-in method used on this phone and which providers are linked."
       }
     }
   ]
