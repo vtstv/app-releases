@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-12T16:06:14Z",
+  "updatedAt": "2026-12-13T01:10:17Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.5",
-        "versionName": "1.0.5",
-        "versionCode": 6,
-        "publishedAt": "2026-12-12T16:06:14Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.5/Golos-v1.0.5-b6-release.apk",
+        "tagName": "golos-v1.0.6",
+        "versionName": "1.0.6",
+        "versionCode": 7,
+        "publishedAt": "2026-12-13T01:10:17Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.6/Golos-v1.0.6-b7-release.apk",
         "sizeBytes": 47773718,
-        "sha256": "66ade2a337f1f328f097e9441518c18a8a1312a96f046c7a89409ed3b1810e85",
-        "changelog": "- Added separate Calls, Contacts, and History tabs on Android and the web\n- Added call history clearing with confirmation\n- Improved the responsive web layout, six-digit code entry, and live call diagnostics"
+        "sha256": "5fc3de0539df779361bc7dc9b4c5198de0b319a4243c653bbb43ee0e05528cc0",
+        "changelog": "- Updated Android navigation for calls, contacts, and history\n- Clear call history after confirmation"
       }
     }
   ]
