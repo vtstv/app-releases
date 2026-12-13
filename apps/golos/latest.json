@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.12",
-  "versionName": "1.0.12",
-  "versionCode": 13,
+  "tagName": "golos-v1.0.13",
+  "versionName": "1.0.13",
+  "versionCode": 14,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T13:59:08Z",
-  "changelog": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to.",
+  "publishedAt": "2026-12-13T14:13:22Z",
+  "changelog": "- Call options now appears below Start Call and Join by Invitation.\n- Check your camera and microphone on a dedicated screen with a mic level meter and front/rear camera switching.\n- Choose video quality from a compact vertical menu before or during a call.",
   "changelogs": {
-    "en": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to.",
-    "ru": "- Открывайте «Параметры звонка» на главном экране Android. До создания комнаты можно выбрать имя, камеру, подтверждение входа и качество видео.\n- Камера и микрофон проверяются только по вашей команде.",
-    "de": "- Anrufoptionen in Android öffnen und Name, Kamera, Gastfreigabe und Videoqualität vor dem Anruf einstellen.\n- Kamera und Mikrofon werden nur auf Wunsch geprüft."
+    "en": "- Call options now appears below Start Call and Join by Invitation.\n- Check your camera and microphone on a dedicated screen with a mic level meter and front/rear camera switching.\n- Choose video quality from a compact vertical menu before or during a call.",
+    "ru": "- «Параметры звонка» теперь под кнопками создания звонка и входа по приглашению.\n- Проверяйте камеру и микрофон на отдельном экране с индикатором звука и переключением камер.\n- Выбирайте качество видео в компактном вертикальном меню до или во время звонка.",
+    "de": "- Anrufoptionen stehen jetzt unter Anruf starten und Per Einladung beitreten.\n- Kamera und Mikrofon auf einer eigenen Seite prüfen, mit Pegelanzeige und Wechsel zwischen Front- und Rückkamera.\n- Videoqualität vor oder während eines Anrufs aus einem vertikalen Menü wählen."
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.12-b13-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/Golos-v1.0.12-b13-release.apk",
-      "sizeBytes": 47843870,
-      "sha256": "113bcf0fabde05f782fb757d9a12cbc65babb12c797b18be860e84ccd8e578de"
+      "name": "Golos-v1.0.13-b14-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.13/Golos-v1.0.13-b14-release.apk",
+      "sizeBytes": 47849050,
+      "sha256": "34f469fcba2093e1a754bc5f85a50e0820c41699c8436edd0600f175f98184f0"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.12"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.13/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.13"
 }

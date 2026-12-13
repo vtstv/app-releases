@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-13T13:59:08Z",
+  "updatedAt": "2026-12-13T14:13:22Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.12",
-        "versionName": "1.0.12",
-        "versionCode": 13,
-        "publishedAt": "2026-12-13T13:59:08Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.12/Golos-v1.0.12-b13-release.apk",
-        "sizeBytes": 47843870,
-        "sha256": "113bcf0fabde05f782fb757d9a12cbc65babb12c797b18be860e84ccd8e578de",
-        "changelog": "- Open Call options from the Android Calls screen to set your name, camera, guest approval, and video quality before creating a room.\n- Check your camera and microphone only when you choose to."
+        "tagName": "golos-v1.0.13",
+        "versionName": "1.0.13",
+        "versionCode": 14,
+        "publishedAt": "2026-12-13T14:13:22Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.13/Golos-v1.0.13-b14-release.apk",
+        "sizeBytes": 47849050,
+        "sha256": "34f469fcba2093e1a754bc5f85a50e0820c41699c8436edd0600f175f98184f0",
+        "changelog": "- Call options now appears below Start Call and Join by Invitation.\n- Check your camera and microphone on a dedicated screen with a mic level meter and front/rear camera switching.\n- Choose video quality from a compact vertical menu before or during a call."
       }
     }
   ]
