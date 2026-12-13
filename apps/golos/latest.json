@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.10",
-  "versionName": "1.0.10",
-  "versionCode": 11,
+  "tagName": "golos-v1.0.11",
+  "versionName": "1.0.11",
+  "versionCode": 12,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T13:17:31Z",
-  "changelog": "- Explain chat visibility and retention inside calls\n- Show gated guest contacts and a mobile About screen\n- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method",
+  "publishedAt": "2026-12-13T13:39:14Z",
+  "changelog": "- Choose Auto, Data saver, HD, or Audio only before creating a call or while in the room.\n- Switch the interface language during a call from the globe menu without leaving the room.",
   "changelogs": {
-    "en": "- Explain chat visibility and retention inside calls\n- Show gated guest contacts and a mobile About screen\n- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method",
-    "ru": "- Explain chat visibility and retention inside calls\n- Show gated guest contacts and a mobile About screen\n- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method",
-    "de": "- Explain chat visibility and retention inside calls\n- Show gated guest contacts and a mobile About screen\n- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method"
+    "en": "- Choose Auto, Data saver, HD, or Audio only before creating a call or while in the room.\n- Switch the interface language during a call from the globe menu without leaving the room.",
+    "ru": "- Выбирайте «Авто», «Экономия трафика», «HD» или «Только звук» перед созданием звонка или уже в комнате.\n- Меняйте язык интерфейса через меню с глобусом, не выходя из звонка.",
+    "de": "- Automatisch, Datensparmodus, HD oder Nur Audio vor oder während eines Anrufs auswählen.\n- Die Oberflächensprache im Globus-Menü wechseln, ohne den Anruf zu verlassen."
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.10-b11-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.10/Golos-v1.0.10-b11-release.apk",
-      "sizeBytes": 47834550,
-      "sha256": "cc02f80998b729b095088ac67530861fba397c18d611197e5b6e8e9eb34c0528"
+      "name": "Golos-v1.0.11-b12-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.11/Golos-v1.0.11-b12-release.apk",
+      "sizeBytes": 47840118,
+      "sha256": "b86bb9d867ef3cad92e31b1b868cf14d2953747b8b730327f5cf67f5e27df97f"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.10/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.10"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.11/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.11"
 }
