@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.6",
-  "versionName": "1.0.6",
-  "versionCode": 7,
+  "tagName": "golos-v1.0.7",
+  "versionName": "1.0.7",
+  "versionCode": 8,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T01:10:17Z",
-  "changelog": "- Updated Android navigation for calls, contacts, and history\n- Clear call history after confirmation",
+  "publishedAt": "2026-12-13T11:55:15Z",
+  "changelog": "- Confirm your email when creating an Android account.\n- Recover your password with a six-digit email code.\n- Check password requirements as you type and show or hide your password.",
   "changelogs": {
-    "en": "- Updated Android navigation for calls, contacts, and history\n- Clear call history after confirmation",
-    "ru": "- Обновлена навигация по звонкам, контактам и истории\n- Историю звонков теперь можно очистить после подтверждения",
-    "de": "- Navigation für Anrufe, Kontakte und Verlauf aktualisiert\n- Anrufverlauf lässt sich nach Bestätigung löschen"
+    "en": "- Confirm your email when creating an Android account.\n- Recover your password with a six-digit email code.\n- Check password requirements as you type and show or hide your password.",
+    "ru": "- Подтверждение почты при регистрации в Android.\n- Восстановление пароля по шестизначному коду из письма.\n- Подсказки при вводе пароля и кнопка показа пароля.",
+    "de": "- E-Mail-Adresse bei der Android-Registrierung bestätigen.\n- Passwort mit einem sechsstelligen E-Mail-Code zurücksetzen.\n- Passwortregeln beim Tippen prüfen und Passwort ein- oder ausblenden."
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.6-b7-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.6/Golos-v1.0.6-b7-release.apk",
-      "sizeBytes": 47773718,
-      "sha256": "5fc3de0539df779361bc7dc9b4c5198de0b319a4243c653bbb43ee0e05528cc0"
+      "name": "Golos-v1.0.7-b8-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.7/Golos-v1.0.7-b8-release.apk",
+      "sizeBytes": 47808394,
+      "sha256": "8cd79c6da0d7cad52919c631ce69b82e4a7668f326a87528e84cc26fb98bcc69"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.6/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.6"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.7/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.7"
 }
