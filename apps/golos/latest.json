@@ -4,25 +4,25 @@
   "name": "Golos",
   "packageName": "li.murr.golos",
   "channel": "stable",
-  "tagName": "golos-v1.0.8",
-  "versionName": "1.0.8",
-  "versionCode": 9,
+  "tagName": "golos-v1.0.9",
+  "versionName": "1.0.9",
+  "versionCode": 10,
   "minSdk": 26,
-  "publishedAt": "2026-12-13T12:06:45Z",
-  "changelog": "- Sign out on Android and return to guest mode or sign in with another account.\n- See the sign-in method used on this phone and which providers are linked.",
+  "publishedAt": "2026-12-13T12:33:30Z",
+  "changelog": "- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method\n- Defer Android password save until registration succeeds\n- Release Golos 1.0.7 with Android account recovery and admin CAPTCHA",
   "changelogs": {
-    "en": "- Sign out on Android and return to guest mode or sign in with another account.\n- See the sign-in method used on this phone and which providers are linked.",
-    "ru": "- Выход из аккаунта на Android с переходом в гостевой режим и возможностью войти в другой аккаунт.\n- Карточка аккаунта показывает способ входа на этом телефоне и привязанных провайдеров.",
-    "de": "- Auf Android abmelden und den Gastmodus nutzen oder sich mit einem anderen Konto anmelden.\n- Anmeldemethode auf diesem Gerät und verknüpfte Anbieter anzeigen."
+    "en": "- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method\n- Defer Android password save until registration succeeds\n- Release Golos 1.0.7 with Android account recovery and admin CAPTCHA",
+    "ru": "- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method\n- Defer Android password save until registration succeeds\n- Release Golos 1.0.7 with Android account recovery and admin CAPTCHA",
+    "de": "- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method\n- Defer Android password save until registration succeeds\n- Release Golos 1.0.7 with Android account recovery and admin CAPTCHA"
   },
   "assets": {
     "apk": {
-      "name": "Golos-v1.0.8-b9-release.apk",
-      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.8/Golos-v1.0.8-b9-release.apk",
-      "sizeBytes": 47810990,
-      "sha256": "62558e9c429cceffdfe83840203e3ac560b868182da58cb5530ff473d255c363"
+      "name": "Golos-v1.0.9-b10-release.apk",
+      "url": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.9/Golos-v1.0.9-b10-release.apk",
+      "sizeBytes": 47831958,
+      "sha256": "8945d882651e57035f949704cbaa3b76fa25dfe2ca52aefa9c7746dabb70f600"
     }
   },
-  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.8/SHA256SUMS.txt",
-  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.8"
+  "sha256SumsUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.9/SHA256SUMS.txt",
+  "releaseUrl": "https://github.com/vtstv/app-releases/releases/tag/golos-v1.0.9"
 }

@@ -5,7 +5,7 @@
     "website": "https://apps.murr.li",
     "github": "https://github.com/vtstv"
   },
-  "updatedAt": "2026-12-13T12:06:45Z",
+  "updatedAt": "2026-12-13T12:33:30Z",
   "apps": [
     {
       "id": "qrcode",
@@ -94,14 +94,14 @@
       "sourceRepo": "https://github.com/vtstv/golos",
       "manifestUrl": "https://raw.githubusercontent.com/vtstv/app-releases/main/apps/golos/latest.json",
       "latest": {
-        "tagName": "golos-v1.0.8",
-        "versionName": "1.0.8",
-        "versionCode": 9,
-        "publishedAt": "2026-12-13T12:06:45Z",
-        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.8/Golos-v1.0.8-b9-release.apk",
-        "sizeBytes": 47810990,
-        "sha256": "62558e9c429cceffdfe83840203e3ac560b868182da58cb5530ff473d255c363",
-        "changelog": "- Sign out on Android and return to guest mode or sign in with another account.\n- See the sign-in method used on this phone and which providers are linked."
+        "tagName": "golos-v1.0.9",
+        "versionName": "1.0.9",
+        "versionCode": 10,
+        "publishedAt": "2026-12-13T12:33:30Z",
+        "downloadUrl": "https://github.com/vtstv/app-releases/releases/download/golos-v1.0.9/Golos-v1.0.9-b10-release.apk",
+        "sizeBytes": 47831958,
+        "sha256": "8945d882651e57035f949704cbaa3b76fa25dfe2ca52aefa9c7746dabb70f600",
+        "changelog": "- Keep call history on clients and store only usage aggregates\n- Show the authenticated sign-in method in web account settings\n- Add Android sign-out and show the last sign-in method\n- Defer Android password save until registration succeeds\n- Release Golos 1.0.7 with Android account recovery and admin CAPTCHA"
       }
     }
   ]
